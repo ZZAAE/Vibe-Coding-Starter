@@ -27,7 +27,7 @@
   - `spring.sql.init.mode=always`
   - _Requirements: 1.2, 1.3, 1.4, 1.5_
 
-- [ ] 3. DevTool Entity 생성
+- [x] 3. DevTool Entity 생성
   - `src/main/java/com/example/vibecoding/entity/DevTool.java` 파일을 신규 생성한다
   - `@Entity`, `@Table(name = "dev_tool")` 어노테이션을 클래스에 적용한다
   - `Long id` 필드: `@Id`, `@GeneratedValue(strategy = GenerationType.IDENTITY)`
@@ -37,13 +37,13 @@
   - Lombok 없이 기본 생성자, getter/setter를 직접 작성하거나 IDE 자동 생성을 사용한다
   - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 2.6_
 
-- [ ] 4. DevToolRepository 생성
+- [x] 4. DevToolRepository 생성
   - `src/main/java/com/example/vibecoding/repository/DevToolRepository.java` 파일을 신규 생성한다
   - `JpaRepository<DevTool, Long>`를 extends하는 인터페이스로 정의한다
   - `Optional<DevTool> findBySlug(String slug)` 메서드 선언 추가
   - _Requirements: 3.1, 3.2, 3.3_
 
-- [ ] 5. DevToolService 생성
+- [x] 5. DevToolService 생성
   - `src/main/java/com/example/vibecoding/service/DevToolService.java` 파일을 신규 생성한다
   - `@Service` 어노테이션 적용
   - `DevToolRepository`를 `@Autowired`로 주입한다
@@ -55,7 +55,7 @@
     - `.orElseThrow(() -> new NoSuchElementException("도구를 찾을 수 없습니다: " + slug))` 체이닝
   - _Requirements: 4.1, 4.2, 4.3, 4.4_
 
-- [ ] 6. data.sql 초기 데이터 작성 (5개 도구, 한국어 설명)
+- [x] 6. data.sql 초기 데이터 작성 (5개 도구, 한국어 설명)
   - `src/main/resources/data.sql` 파일을 신규 생성한다
   - 아래 5개 도구를 `INSERT` 문으로 작성한다 (모든 한국어 설명 포함):
     - `kiro` (Kiro, AI 에이전트 IDE)

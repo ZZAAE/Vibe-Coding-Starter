@@ -1,0 +1,144 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "2.1 `src/main/resources/templates/fragments/header.html` 생성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491235309
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491381548
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491452857
+      }
+    ],
+    "2.2 `src/main/resources/templates/fragments/footer.html` 생성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491236261
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491382280
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491453802
+      }
+    ],
+    "3. index.html 메인 페이지 작성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491236357
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491461531
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491533888
+      }
+    ],
+    "4. 체크포인트 - 브라우저 렌더링 기본 동작 확인": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491236433
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491549278
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783492106840
+      }
+    ],
+    "5. style.css 작성 (VS Code Dark Theme 스타일)": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491236533
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491462424
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491533222
+      }
+    ],
+    "7. 최종 체크포인트 - 전체 테스트 통과": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491236609
+      }
+    ],
+    "1. HomeController 및 DevTool 데이터 구조 구현": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491344233
+      }
+    ],
+    "2. Thymeleaf Fragment 템플릿 작성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491372489
+      },
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783491453898
+      }
+    ],
+    "6. HomeController 단위 테스트 작성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783492115081
+      }
+    ],
+    "6.1 기본 응답 검증 테스트 작성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783492119415
+      }
+    ],
+    "6.2 Model 속성 검증 테스트 작성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783492119998
+      }
+    ],
+    "6.3 Property 1 & 2 검증 테스트 작성": [
+      {
+        "executionId": "14a0deca-6299-49b5-bc97-ad33beae0a01",
+        "chatSessionId": "sess_d56d1ea7-9857-4ef0-a30e-fda79aefa9ce",
+        "timestamp": 1783492120880
+      }
+    ]
+  }
+}
